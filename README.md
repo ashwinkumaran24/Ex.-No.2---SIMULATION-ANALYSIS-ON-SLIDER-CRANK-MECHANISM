@@ -56,11 +56,11 @@
 
 ### Input Variables
 
-![Input Variables](images/variables.png)
+![Input Variables](input.png)
 
 ### Simulation Output
 
-![Simulation Output](images/output.png)
+![Simulation Output](output.png)
 
 ### Name:Ashwin Kumaran P
 
